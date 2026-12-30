@@ -1,0 +1,23 @@
+{
+  "name": "ws4-mobile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "wdio run ./wdio.conf.ts",
+    "coldstart": "node perf/coldstart.mjs"
+  },
+  "devDependencies": {
+    "@wdio/cli": "latest",
+    "@wdio/local-runner": "latest",
+    "@wdio/mocha-framework": "latest",
+    "@wdio/spec-reporter": "latest",
+    "@wdio/appium-service": "latest",
+    "@wdio/globals": "latest",
+    "appium": "latest",
+    "appium-uiautomator2-driver": "latest",
+    "typescript": "~5",
+    "tsx": "latest",
+    "@types/node": "latest",
+    "@types/mocha": "latest"
+  }
+}
